@@ -1,0 +1,17 @@
+.claude/
+.cursor/
+.codex/
+.windsurf/
+.aider*
+.continue/
+.mcp.json
+CLAUDE.local.md
+settings.local.json
+.env
+.env.*
+.env.example
+local.settings.json
+local.settings.example.json
+*.pem
+*.key
+.DS_Store
